@@ -4,25 +4,6 @@ A complete local-first AI video editing workspace powered by **FFmpeg**, **Whisp
 
 ---
 
-## Folder Structure
-
-```text
-video/
-├── README.md                  # Prompts, style gallery, and setup guide
-├── docs/styles/               # Visual style reference cards for quick selection
-├── tools/                     # Installed AI video editing engines & agent skills
-│   ├── video-use/             # Conversation-driven video editor (transcription, EDL, PiP, SFX)
-│   ├── anidoodle/             # Pure-code hand-drawn illustrations & timelapses (32 styles)
-│   ├── huashu-art-motion/     # Artistic motion graphics & explainer grammars (36 styles)
-│   ├── vox-director/          # Vox-style paper-collage explainer & A-roll director
-│   └── brag/                  # Launch video generator powered by HyperFrames
-├── assets/                    # Curated style references, B-rolls, SFX, and prompt templates
-└── projects/                  # Your video projects (raw footage + edit/ outputs)
-    └── honey-token/           # Example project (9:16 vertical Reel with split-hook & captions)
-```
-
----
-
 ## Installed Tools & Engines
 
 ### 1. `video-use` (`tools/video-use`)
@@ -182,3 +163,22 @@ Pick any visual style below and copy its prompt directly into your editing reque
 ### 11. Vox Director — Paper-Collage Explainer (`tools/vox-director`)
 **Prompt:**
 > Use **`vox-director`** (`tools/vox-director`) to turn this topic/talking-head into a Vox-style paper-collage explainer with torn-paper cut-outs, halftone textures, bold cut-out headlines, and burned captions.
+
+
+
+## Folder Structure
+
+```text
+video/
+├── README.md                  # Prompts, style gallery, and setup guide
+├── docs/styles/               # Visual style reference cards for quick selection
+├── tools/                     # Installed AI video editing engines & agent skills
+│   ├── video-use/             # Conversation-driven video editor (transcription, EDL, PiP, SFX)
+│   ├── anidoodle/             # Pure-code hand-drawn illustrations & timelapses (32 styles)
+│   ├── huashu-art-motion/     # Artistic motion graphics & explainer grammars (36 styles)
+│   ├── vox-director/          # Vox-style paper-collage explainer & A-roll director
+│   └── brag/                  # Launch video generator powered by HyperFrames
+├── assets/                    # Curated style references, B-rolls, SFX, and prompt templates
+└── projects/                  # Your video projects (raw footage + edit/ outputs)
+    └── honey-token/           # Example project (9:16 vertical Reel with split-hook & captions)
+```
