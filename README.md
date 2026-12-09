@@ -31,24 +31,18 @@ video/
 Conversation-driven video editor: silence/filler cutting, 30ms audio crossfades, color grading, circular PiP, SFX mixing, and burned captions.
 
 ### 2. `anidoodle` (`tools/anidoodle`)
-<img src="docs/tools/anidoodle-hero.jpg" width="680" alt="anidoodle hero" />
+<img src="docs/tools/anidoodle-banner.jpg" width="680" alt="anidoodle artist table banner" />
+<img src="docs/tools/anidoodle-styles.jpg" width="680" alt="anidoodle 32 styles" />
 
 Pure-code hand-drawn illustrations, drawing timelapses, and synthesized music across 32 styles.
 
 ### 3. `huashu-art-motion` (`tools/huashu-art-motion`)
-<img src="docs/tools/huashu-hero.png" width="680" alt="huashu-art-motion hero" />
+<img src="docs/tools/huashu-art-motion-hero.jpg" width="680" alt="huashu-art-motion hero" />
 
 36 art styles and 9 explainer animation grammars for narrated films and motion graphics.
 
 ### 4. `vox-director` (`tools/vox-director`)
-<table>
-  <tr>
-    <td width="25%"><img src="docs/tools/vox-football.jpg" width="100%" alt="Vox Director Football" /></td>
-    <td width="25%"><img src="docs/tools/vox-mexican.jpg" width="100%" alt="Vox Director Mexican Food" /></td>
-    <td width="25%"><img src="docs/tools/vox-money.jpg" width="100%" alt="Vox Director Money" /></td>
-    <td width="25%"><img src="docs/tools/vox-silicon-valley.jpg" width="100%" alt="Vox Director Silicon Valley" /></td>
-  </tr>
-</table>
+<img src="docs/tools/vox-director-hero.jpg" width="680" alt="Vox Director paper collage" />
 
 Vox-style paper-collage explainer & ad director (torn-paper cut-outs, halftone textures, talking-head A-roll, voiceover, and captions).
 
@@ -56,6 +50,11 @@ Vox-style paper-collage explainer & ad director (torn-paper cut-outs, halftone t
 <img src="docs/tools/brag-hero.png" width="680" alt="brag hero" />
 
 Turns any project website or repo into a polished launch video powered by **HyperFrames** (plus lean `/brag-slim` mode).
+
+### 6. `Manim` (`tools/video-use/skills/manim-video`)
+<img src="docs/tools/manim-hero.png" width="680" alt="Manim Mathematical Animation Engine" />
+
+Mathematical animation engine for equations, graph morphs, state machines, and technical explainers.
 
 ### Core CLI Stack
 - **FFmpeg 8.1 & FFprobe** — Cutting, scaling, PiP compositing, `-14 LUFS` loudness normalization
