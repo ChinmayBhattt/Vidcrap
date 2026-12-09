@@ -17,7 +17,7 @@ node_modules/
 .hyperframes/
 
 # Cloned external tool repos (documented in README.md)
-tools/
+/tools/
 
 # Per-project intermediate transcripts, graded clips, and verification frames
 projects/*/edit/clips_graded/
