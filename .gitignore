@@ -1,0 +1,32 @@
+# OS & Editors
+.DS_Store
+*.swp
+
+# Large media & archives (keep raw footage, renders, and zip assets local)
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.zip
+*.pt
+
+# Python / Node environments & caches
+.venv/
+__pycache__/
+node_modules/
+.hyperframes/
+
+# Cloned external tool repos (documented in README.md)
+tools/
+
+# Per-project intermediate transcripts, graded clips, and verification frames
+projects/*/edit/clips_graded/
+projects/*/edit/transcripts/
+projects/*/edit/captions_png/
+projects/*/edit/verify/
+projects/*/edit/ref_analysis/
+projects/*/edit/concat.txt
+projects/*/edit/master.ass
+assets/AI Video Edit - Assets/Styles folder used in the video/B rolls/
+assets/AI Video Edit - Assets/Styles folder used in the video/motion_examples_mp4/
+assets/AI Video Edit - Assets/Styles folder used in the video/sound_effects/
