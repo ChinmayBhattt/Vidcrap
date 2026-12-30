@@ -166,10 +166,22 @@ Pick any visual style below and copy its prompt directly into your editing reque
 
 
 
+## Claude Code Skills (`.claude/skills/`)
+
+Ready-to-use video editing skills that Claude Code automatically picks up inside this repository:
+
+- **`reel-edit`** — 9:16 vertical Reel/Short pipeline (50/50 split-hook, style cards, circular facecam PiP, black-pill captions, SFX, `-14 LUFS`).
+- **`silence-cut`** — Whisper word-level transcription, silence/retake trimming with 30ms crossfades, alternating `1.0x ↔ 1.07x` zoom cuts, and safe-zone captions.
+- **`style-frame`** — Design tokens for `d01`–`d08` plus `anidoodle`, `huashu-art-motion`, and `vox-director` engines.
+- **`audio-master`** — Two-pass FFmpeg `-14 LUFS` loudness normalization, voice cleanup chain, and non-ducking SFX mixing.
+
+---
+
 ## Folder Structure
 
 ```text
 video/
+├── .claude/skills/            # Repo-local Claude Code video editing skills
 ├── README.md                  # Prompts, style gallery, and setup guide
 ├── docs/styles/               # Visual style reference cards for quick selection
 ├── tools/                     # Installed AI video editing engines & agent skills
